@@ -3,6 +3,11 @@ assets:
   source: c:\users\ryan\tinellbianlanguages\www\data\data.src
 entries:
 - - Welcome to Tinellb!
+  - Sections
+  - Writing
+  - Entropy Relented
+imes:
+  autocorrect: c:\users\ryan\tinellbianLanguages\www\data\assets\autocorrect.ime
 files: c:\users\ryan\tinellbianlanguages\!smeagol\files.yml
 languages: c:\users\ryan\tinellbianlanguages\www\data\assets\languages.yml
 links:

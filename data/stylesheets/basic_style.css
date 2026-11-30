@@ -647,3 +647,32 @@ footer .copyright p {
         width: 100%;
     }
 }
+
+@media print {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    dt {
+        color: black;
+    }
+
+    nav.sidebar {
+        display: none;
+    }
+
+    nav.mini {
+        display: none;
+    }
+
+    .primary {
+        width: 100%;
+    }
+
+    table {
+        break-inside: avoid;
+    }
+}

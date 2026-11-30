@@ -41,6 +41,7 @@ default:
   props:
     font: Dubai
     size: 18
+    ime: autocorrect
 desktop: span
 dl:
   cat: list
@@ -79,7 +80,9 @@ internal-link: link
 javascript:
   cat: script
   type: div
-label: block
+label:
+  cat: form
+  type: block
 label-for:
   cat: eplist
   close: </label>
@@ -122,12 +125,12 @@ sort-button:
   category: sorts
   pipe: '>'
   type: line
-sorts:
-  close: </form>
-  open: <form id="sorts" class="sorts">
+  cat: form
+form|sorts#sorts:
   props:
     left: 25
   type: block
+  cat: form
 span:
   end: ''
   open: '<span '

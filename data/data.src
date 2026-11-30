@@ -19,10 +19,15 @@ entries:
                   text:
                   - <h1>Entropy Relented</h1>
                   - Entropy relented, and I awoke. That principle which had held sway through all the dark millennia now allowed a singular point of order in the vast emptiness -- me. Reaching forth, I carved out a bubble, within which I began designing Tinellb. I unfurled its dimensions of space, time, reality and gingla.
+                  - I was alone in the universe, but gradually became aware of another presence. Thus I met Caëmi. We found a planet together, Thilia, and dwelt there.
                   - Yao made spacetime, Caëmi made energy, then Selu made matter.
                   - Volzd, when she was born, gave rise to the subtle planes. When Ziguti arose, they divided the subtle planes between them; Volzd for inwards, Ziguti outwards. With Qolt came reason as well as instinct. Selu died to give Choice to the life within the universe. Then Vùalq took over Selu's duties that pertained to physical life, while Tserron (who himself arose from that physical life) presided over the rest of physical plane material. Teydu, whose principle had always existed, was finally realised with personhood by Yao when he left Thilia.
-                  position: '2.20'
-                  date: '2026-11-21'
+                  - Yao - choice
+                  - Tayedu - chance
+                  - Caëmi - community
+                  - Tserron - circumstance
+                  position: '3.147'
+                  date: '2026-11-30'
                 Detsora’s Diary:
                   date: '2025-04-16'
                   position: '11.719'
@@ -99,7 +104,7 @@ entries:
               - <eplist>put here</eplist>
               - <noscript><ul><template>eplist</template></ul></noscript>
               - <arrow-left>top</arrow-left><javascript>
-              - <sorts><checkbox>series|series</checkbox> <label-for>series|Show Series Name</label-for>
+              - <form|sorts#sorts><checkbox>series|series</checkbox> <label-for>series|Show Series Name</label-for>
               - <checkbox>showFilm|films</checkbox> <label-for>showFilm|Films</label-for>
               - <checkbox>showMovie|movies</checkbox> <label-for>showMovie|TV Movies</label-for>
               - <checkbox>showMiniseries|miniseries</checkbox> <label-for>showMiniseries|Miniseries</label-for>
@@ -114,7 +119,7 @@ entries:
               - <sort-button>Random</sort-button>
               - <sort-button>Calendar</sort-button>
               - <sort-button>Wallet</sort-button>
-              - <sort-button>Default</sort-button></sorts></javascript>
+              - <sort-button>Default</sort-button></form|sorts#sorts></javascript>
               - <arrow-right>bottom</arrow-right>
               - <span>bottom</span>
               - <script>src="<internal-link>data/scripts/eplist.js</internal-link>"</script>

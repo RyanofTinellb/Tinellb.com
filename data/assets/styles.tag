@@ -39,8 +39,10 @@ cite:
 default:
   block: default
   props:
-    font: Dubai
-    size: 18
+    background: '#112'
+    colour: '#efe'
+    font: Nirmala Text
+    size: 14
     ime: autocorrect
 desktop: span
 dl:

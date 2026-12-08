@@ -31,7 +31,7 @@ checkbox:
   open: <input type="checkbox" id="
   pipe: '" name="'
   props:
-    background: '#ccffff'
+    background: '#cff'
   cat: eplist
 cite:
   props:
@@ -51,7 +51,7 @@ dl:
   end: </dd>
   pipe: </dt><dd>
   props:
-    background: '#ccccdd'
+    background: '#ccd'
 em:
   props:
     italics: true
@@ -60,7 +60,7 @@ eplist:
   close: </slot>
   open: <slot class="eplist">
   props:
-    background: '#ff9999'
+    background: '#f99'
   type: div
 h1:
   type: heading
@@ -91,7 +91,7 @@ label-for:
   open: <label for="
   pipe: '">'
   props:
-    background: '#ffccff'
+    background: '#fcf'
 mailto:
   close: </a>
   open: <a href="

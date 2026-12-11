@@ -79,6 +79,11 @@ h2:
     top: 15
   type: heading
 internal-link: link
+i:
+  props:
+    italics: true
+  key: i
+  cat: format
 javascript:
   cat: script
   type: div

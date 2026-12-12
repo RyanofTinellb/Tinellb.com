@@ -234,6 +234,15 @@
         <p style="color: #cc9"><img src="Purification_Gel.png" />cc9: Canister</p>
         <p style="color: #6c9"><img src="Tungsten.png" />6c9: Wolfram <code>W</code></p>
         <p style="color: #390"><img src="Tungsten_Rod.png" />390: Wolfram rod <code>(Tox)W<sub>8</code></p>
+            <h2>Magnetaris</h2>
+            <p style="color: #fcf"><img src="Toxic_Goo.png" />fcf: Neodymium <code>Nd</code></p>
+        <p style="color: #336"><img src="Toxic_Water.png" />336: Lodestone</p>
+        <p style="color: #609"><img src="Toxic_Spores.png" />609: Solenoid</p>
+        <p style="color: #f3c"><img src="Toxins.png" />f3c: Plasma</p>
+        <p style="color: #639"><img src="Microplastics.png" />f9c: Lightning</p>
+        <p style="color: #c0f"><img src="Purified_Water.png" />c0f: Magnetar</p>
+        <p style="color: #c3f"><img src="Purified_Water.png" />c3f: SQUID</p>
+        <p style="color: #93c"><img src="Chlorine_Dioxide.png" />93c: Tokamak</p>
         <h2>Places</h2>
         <p style="color: #0ff"><img src="Living_Compartment.png" />0ff: HOME</p>
         <p style="color: #f9c"><img src="Nuclear_Fusion_generator.png" />f09: Icarus</p>
@@ -368,7 +377,8 @@
     <script> paras = new Map(Array.from(document.getElementsByTagName('p')).map(a => a.innerHTML.replace(/<img src=".*?">/, '').split(': '))); console.log(Array.from(document.getElementsByTagName('p')).length, paras.size); console.table(paras); let alphas = ['0', '3', '6', '9', 'c', 'f']; const betas = []; for (let i of alphas) { for (let j of alphas) { for (let k of alphas) { betas.push([i, j, k].join('')); } } } const gammae = betas.filter(a => !paras.has(a)); const SPARES = document.getElementById('spares'); text = ''; for (gamma of gammae) {
             let p = text += `<p style="color: #${gamma};">${gamma}: Nothing</p>
 `;
-        }  // SPARES.innerHTML = text; makers = document.getElementsByClassName('maker'); ingredients = document.getElementsByClassName('ingredient'); compounds = Array.from(document.getElementsByClassName('maker')).filter(a => a?.children[1]?.className == 'ingredient'); console.log(makers.length, ingredients.length - compounds.length, compounds.length) </script>
+        } 
+    // SPARES.innerHTML = text; makers = document.getElementsByClassName('maker'); ingredients = document.getElementsByClassName('ingredient'); compounds = Array.from(document.getElementsByClassName('maker')).filter(a => a?.children[1]?.className == 'ingredient'); console.log(makers.length, ingredients.length - compounds.length, compounds.length) </script>
 </body>
 
 </html>
